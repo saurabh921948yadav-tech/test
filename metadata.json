@@ -1,0 +1,6 @@
+{
+  "name": "Mayank's track",
+  "description": "Offline-first 66-day habit transformation and life reset companion with personalized quests, XP gamification, 8 productivity mini-tools, motivational cards, and full 66-day progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
